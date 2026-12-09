@@ -11,6 +11,10 @@ A simple management system for small auto repair shops. It keeps a record of cus
 - Income and pending balance reports
 - English / Spanish interface
 
+## Screenshots
+![Dashboard](screenshots/dashboard.png)
+![Customers](screenshots/customers.png)
+
 ## Tech Stack
 
 - Python
@@ -21,7 +25,7 @@ A simple management system for small auto repair shops. It keeps a record of cus
 ## Installation
 
 ```
-git clone <your-repo-url>
+git clone https://github.com/yefer30-maker/Business_Manager.git
 cd Business_Manager
 pip install -r requirements.txt
 python database.py
